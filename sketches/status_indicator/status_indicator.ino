@@ -13,7 +13,7 @@ void loop() {
   if (receivedPulse && latestMicroPeriod > 0) {
     unsigned long frequency = 1000000 / latestMicroPeriod;
 
-    if (frequency > 760) {
+    if (frequency > 750) {
       Serial.println("ALERT: HIGH FREQUENCY");
       digitalWrite(12, HIGH);
     } else {
