@@ -5,11 +5,12 @@
 	(uuid "deeefe30-e4ca-413e-a2af-7ee47c81c89d")
 	(paper "A4")
 	(title_block
-		(title "Analog Audio Signal Chain with Arduino Nano Telemetry")
+		(title "Mixed Signal Audio Monitor")
 		(date "2026-12-19")
 		(rev "v1.0")
 		(company "EimizuDev")
-		(comment 1 "Bench Supply: 5.0 V | Arduino: USB 5 V (Shared GND only)")
+		(comment 1 "Audio OR Nano monitor (mutually exclusive)")
+		(comment 2 "5V bench vs USB GND shared")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Audio:LM386"
