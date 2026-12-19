@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -673,7 +673,7 @@
         "uuid": "deeefe30-e4ca-413e-a2af-7ee47c81c89d"
       }
     ],
-    "used_designators": "#PWR1-6,C4-6,C=10μF1-2,C_in1,K1,R3-9,R_1,R_bias_in1,R_f1,R_filt1,R_in1,U2",
+    "used_designators": "#PWR1-6,A1,C4-10,C=10μF1-2,C_in1,D1,K1,LS1,R3-11,R_1,R_bias_in1,R_f1,R_filt1,R_in1,U2-3",
     "variants": []
   },
   "sheets": [
